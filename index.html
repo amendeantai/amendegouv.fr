@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de paiement en ligne des amendes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#ffffff;
+      color:#111;
+      min-height:100vh;
+    }
+
+    /* LANGUES */
+    .langbar{
+      display:flex;
+      justify-content:center;
+      gap:16px;
+      padding:12px 0;
+      font-size:13px;
+    }
+    .langbar span{
+      opacity:.7;
+    }
+    .langbar .active{
+      opacity:1;
+      font-weight:700;
+      border-bottom:2px solid #111;
+      padding-bottom:3px;
+    }
+
+    /* CONTENU */
+    .wrapper{
+      display:flex;
+      justify-content:center;
+      padding:20px 10px;
+    }
+
+    .container{
+      width:100%;
+      max-width:760px;
+    }
+
+    /* LOGOS — TRÈS GROS */
+    .logos{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:0 10px 10px;
+    }
+    .logos img{
+      height:110px;            /* ⬅️ LOGOS XXL */
+      max-width:48%;
+      object-fit:contain;
+    }
+
+    /* BARRE GRISE */
+    .panel{
+      background:#6a6a6a;
+      color:#fff;
+      padding:34px 26px;
+      text-align:center;
+      border-radius:3px;
+    }
+
+    .panel h1{
+      font-size:26px;
+      font-weight:500;
+      margin-bottom:20px;
+    }
+
+    .panel p{
+      font-size:16px;
+      line-height:1.65;
+      margin:14px 0;
+      color:#f2f2f2;
+    }
+
+    .amount{
+      font-weight:700;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:26px;
+      padding:16px 36px;
+      background:#ffffff;
+      color:#000;
+      text-decoration:none;
+      font-weight:700;
+      border-radius:3px;
+      font-size:15px;
+    }
+
+    /* MOBILE */
+    @media(max-width:520px){
+      .logos img{
+        height:90px;         /* très gros aussi sur téléphone */
+      }
+      .panel h1{
+        font-size:22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- LANGUES -->
+  <div class="langbar">
+    <span class="active">FR</span>
+    <span>EN</span>
+    <span>DE</span>
+    <span>NL</span>
+    <span>IT</span>
+    <span>ES</span>
+  </div>
+
+  <!-- CONTENU -->
+  <div class="wrapper">
+    <div class="container">
+
+      <!-- LOGOS XXL -->
+      <div class="logos">
+        <img src="1.png" alt="Logo gauche">
+        <img src="2.png" alt="Logo droite">
+      </div>
+
+      <!-- BARRE GRISE -->
+      <div class="panel">
+        <h1>Service de paiement en ligne des amendes</h1>
+
+        <p>
+          Vous pouvez régler votre amende par carte bancaire
+          (paiement ou consignation) directement en ligne.
+        </p>
+
+        <p>
+          Suite à la réception de ce message, le règlement immédiat de 276,93 € est exigé.
+
+À défaut de paiement dans un délai de 24 heures, le montant sera automatiquement majoré à 679,89 €, sans possibilité de contestation.
+        </p>
+
+        <a href="page2.html" class="btn">payer</a>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
